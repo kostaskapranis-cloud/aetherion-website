@@ -107,6 +107,29 @@ TERMS_EL = f"""<p class="upd">Τελευταία ενημέρωση: {UPDATED_EL
 <h2>Ερωτήσεις και παράπονα</h2>
 <p>Αν κάτι δεν πάει καλά, πείτε μας στο <a href="mailto:{EMAIL}">{EMAIL}</a> και θα κάνουμε ό,τι μπορούμε. Οι καταναλωτές μπορούν επίσης να απευθυνθούν στον Συνήγορο του Καταναλωτή (<a href="https://www.synigoroskatanaloti.gr">www.synigoroskatanaloti.gr</a>). Οι όροι διέπονται από το ελληνικό δίκαιο.</p>"""
 
+
+UPDATED_TR = "2 Aralık 2026"
+WHO_TR = f"""<p>Aetherion Urban Elegance, Yunanistan'da kayıtlı bir komandit şirket olan <b>{COMPANY}</b> tarafından işletilmektedir.</p>
+<ul><li>Merkez adresi: Anatolikis Thrakis, 68131 Dedeağaç, Yunanistan</li><li>Genel Ticaret Sicili (ΓΕΜΗ) no. {GEMI} · KDV no. {VAT}</li>
+<li>Tesis: Thrakis &amp; Thermopylon (köşe), Nea Chili, 68100 Dedeağaç, Yunanistan · Mülk sicil no. (AMA) {AMA}</li>
+<li>E-posta: <a href="mailto:{EMAIL}">{EMAIL}</a> · Telefon / WhatsApp: {PHONE}</li></ul>"""
+RULES_TR = [("Giriş", "15:00'ten itibaren kendi kendine giriş · resepsiyon yok, bilgileri varışınızdan önce gönderiyoruz"), ("Çıkış", "11:00'e kadar"), ("Çocuklar", "Her yaşta hoş karşılanır · 13 yaş ve üzeri yetişkin ücretine tabidir"), ("Bebek yatağı", "0–3 yaş ücretsiz, talep üzerine · ilave yatak yok"), ("Evcil hayvan", "Kabul edilmez"), ("Sigara", "Tüm alanlarda içilmez"), ("Parti", "Parti ve etkinlik yapılamaz"), ("Sessizlik saatleri", "23:00 – 07:00")]
+TERMS_TR = f"""<p class="upd">Son güncelleme: {UPDATED_TR}</p>
+<p>Bu koşullar, web sitemiz, WhatsApp veya e-posta yoluyla doğrudan bizimle yapılan konaklamalar için geçerlidir. Booking.com üzerinden yapılan rezervasyonlar Booking.com'un koşullarına tabidir.</p>
+<h2>Hakkımızda</h2>{WHO_TR}
+<h2>Rezervasyon</h2>
+<p>Bize tarihlerinizi, kişi sayısını ve tercih ettiğiniz odayı gönderin. Size müsaitlik ve fiyat bilgisiyle dönüş yaparız. Rezervasyonunuz, size e-posta veya WhatsApp ile yazılı olarak onayladığımızda kesinleşir.</p>
+<h2>Fiyatlar ve ödeme</h2>
+<ul><li>Fiyatlar euro cinsindendir. Size onayladığımız fiyata KDV dahildir; yasal olarak gereken diğer ücretler onayımızda belirtilir.</li>
+<li>Ödeme yöntemini ve zamanını rezervasyonunuzu onaylarken sizinle birlikte belirleriz. Yunan yasaları nakit ödemeleri 500 € ile sınırlar; daha yüksek tutarlar kart veya banka havalesi ile ödenir.</li></ul>
+<h2>İptaller</h2>
+<ul><li>Doğrudan rezervasyonlar, aynı oda ve tarihler için Booking.com ilanımızdaki iptal politikasının aynısına tabidir. Kesin iptal koşullarını yazılı onayımızda belirtiriz.</li>
+<li>Uzaktan satışlar için geçerli 14 günlük cayma hakkı, belirli tarihler için rezerve edilen konaklamalara uygulanmaz (2011/83/AB sayılı Direktif, madde 16(l)).</li></ul>
+<h2>Ev kuralları</h2>{rl(RULES_TR)}
+<p>Odalar en fazla 3 yetişkin veya 4 kişi (2 yetişkin ve 2 çocuk) içindir. Lütfen daireye özen gösterin; normal kullanımı aşan hasarlar ücretlendirilebilir.</p>
+<h2>Sorular ve şikâyetler</h2>
+<p>Bir sorun olursa lütfen <a href="mailto:{EMAIL}">{EMAIL}</a> adresinden bize bildirin, çözmek için elimizden geleni yaparız. Tüketiciler ayrıca Yunanistan Tüketici Ombudsmanı'na (<a href="https://www.synigoroskatanaloti.gr">www.synigoroskatanaloti.gr</a>) başvurabilir. Bu koşullar Yunan hukukuna tabidir.</p>"""
+
 CSS = """:root{color-scheme:light dark;--bg:light-dark(#fbf9f5,#171513);--ink:light-dark(#24201c,#efe9e1);--muted:light-dark(#6f665c,#b3a99c);--line:light-dark(#e7e0d6,#35302b);--oak:light-dark(#b98a5c,#c99a6a);--oak-soft:light-dark(#efe3d4,#2c2620)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:300 16.5px/1.65 Commissioner,system-ui,sans-serif}
 a{color:var(--oak)}header{border-bottom:1px solid var(--line);padding:14px max(5vw,18px);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -118,7 +141,7 @@ h1{font-weight:200;font-size:clamp(36px,5vw,52px);line-height:1.1;margin:0 0 8px
 section+section{border-top:1px solid var(--line);margin-top:48px;padding-top:8px}
 footer{border-top:1px solid var(--line);padding:24px max(5vw,18px);font-size:13px;color:var(--muted);text-align:center}"""
 
-def page(slug, title_en, title_el, en, el):
+def page(slug, title_en, title_el, en, el, title_tr=None, tr=None):
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title_en} | Aetherion Urban Elegance</title><meta name="description" content="{title_en} of Aetherion Urban Elegance, Nea Chili, Alexandroupoli.">
@@ -126,14 +149,14 @@ def page(slug, title_en, title_el, en, el):
 <link rel="icon" type="image/png" href="/img/icon.png"><link rel="stylesheet" href="/fonts/fonts.css"><style>{CSS}</style></head>
 <body><header><a href="/"><img src="/img/logo.png" alt="Aetherion Urban Elegance" width="180" height="108"></a>
 <nav><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav></header>
-<main><div class="lang"><a href="#en">English</a><a href="#el" lang="el">Ελληνικά</a></div>
+<main><div class="lang"><a href="#en">English</a><a href="#el" lang="el">Ελληνικά</a>{'<a href="#tr" lang="tr">Türkçe</a>' if tr else ""}</div>
 <section id="en"><h1>{title_en}</h1>{en}</section>
-<section id="el" lang="el"><h1>{title_el}</h1>{el}</section></main>
+<section id="el" lang="el"><h1>{title_el}</h1>{el}</section>{f'<section id="tr" lang="tr"><h1>{title_tr}</h1>{tr}</section>' if tr else ""}</main>
 <footer>© 2026 Aetherion Urban Elegance · {COMPANY} · ΓΕΜΗ {GEMI} · VAT {VAT}</footer></body></html>
 """
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-for slug, ten, tel, en, el in [("privacy", "Privacy notice", "Πολιτική απορρήτου", PRIVACY_EN, PRIVACY_EL), ("terms", "Booking terms", "Όροι κράτησης", TERMS_EN, TERMS_EL)]:
+for slug, ten, tel, en, el, ttr, tr in [("privacy", "Privacy notice", "Πολιτική απορρήτου", PRIVACY_EN, PRIVACY_EL, None, None), ("terms", "Booking terms", "Όροι κράτησης", TERMS_EN, TERMS_EL, "Rezervasyon koşulları", TERMS_TR)]:
     os.makedirs(os.path.join(root, slug), exist_ok=True)
-    open(os.path.join(root, slug, "index.html"), "w", encoding="utf-8").write(page(slug, ten, tel, en, el))
+    open(os.path.join(root, slug, "index.html"), "w", encoding="utf-8").write(page(slug, ten, tel, en, el, ttr, tr))
 print("built privacy, terms")
