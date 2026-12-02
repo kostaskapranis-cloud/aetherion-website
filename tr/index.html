@@ -21,8 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LodgingBusiness", "name": "Aetherion Urban Elegance", "alternateName": ["Aetherion", "Aetherion Alexandroupoli"], "url": "https://aetherion-elegance.gr/", "logo": "https://aetherion-elegance.gr/img/logo.png", "image": ["https://aetherion-elegance.gr/img/og-image.jpg", "https://aetherion-elegance.gr/img/deluxe-pro-wide.jpg", "https://aetherion-elegance.gr/img/apt-living-pro.jpg"], "description": "Newly renovated rooms and apartments in Nea Chili, Alexandroupoli, 100 metres from the sea and five minutes from the city centre.", "telephone": "+306936635119", "address": {"@type": "PostalAddress", "streetAddress": "Thrakis & Thermopylon (corner)", "addressLocality": "Alexandroupoli", "addressRegion": "Nea Chili", "postalCode": "68100", "addressCountry": "GR"}, "hasMap": "https://maps.app.goo.gl/t2V6gWfshYHNwVKQ6", "checkinTime": "15:00", "checkoutTime": "11:00", "petsAllowed": false, "smokingAllowed": false, "availableLanguage": ["Greek", "English", "German", "Spanish", "Italian"], "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Free parking", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Air conditioning", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Kitchenette", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Balcony", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Self check-in", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Smart TV", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Walk-in shower", "value": true}], "sameAs": ["https://www.booking.com/hotel/gr/aetherion-urban-elegance.html"]}</script>
 <link rel="icon" type="image/png" href="/img/icon.png"><link rel="apple-touch-icon" href="/img/icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@200;300;400;500;600&display=swap">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 .vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 /* VOICE: calm, warm, unhurried – a boutique stay, not a chain hotel.
@@ -203,6 +202,7 @@ dialog{border:0;padding:0;background:transparent;max-width:min(96vw,1400px);max-
 dialog::backdrop{background:rgba(15,12,10,.9)}
 dialog img{max-height:88vh;width:auto;margin:0 auto;border-radius:4px}
 dialog button{position:fixed;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:#222;font-size:22px;cursor:pointer}
+.consent{font-size:13px;opacity:.85;margin:0}.consent a{color:inherit}
 </style>
 </head>
 <body>
@@ -375,6 +375,7 @@ dialog button{position:fixed;top:14px;right:14px;width:46px;height:46px;border-r
         <p class="avmsg" id="avMsg" aria-live="polite"></p>
       </div>
       <label class="full"><span data-t="l_msg">Message (optional)</span><textarea id="fMsg"></textarea></label>
+      <p class="full consent"><span data-t="cons1">By sending a request you agree to our</span> <a href="/terms/" data-t="terms_l2">booking terms</a> <span data-t="cons2">and</span> <a href="/privacy/" data-t="priv_l2">privacy notice</a><span data-t="cons3">.</span></p>
       <div class="out-actions"><button class="btn" type="submit" id="sendBtn" data-t="l_send">Send request</button><span id="err" role="alert" style="color:#ffb4a0;font-size:14px"></span></div>
       <div class="out thanks" id="thanks" hidden><b data-t="ty_title">Thank you!</b><br><span data-t="ty_text">We have received your request and will reply shortly with availability and our best price.</span></div>
       <div id="fallback" hidden class="full">
@@ -401,6 +402,8 @@ dialog button{position:fixed;top:14px;right:14px;width:46px;height:46px;border-r
     <div class="flegal">
       <span>© <span id="yr"></span> Aetherion Urban Elegance · <span data-t="managed">Managed by</span> Konstantinos Kapranis E.E.</span>
       <span><span data-t="licence">Property registry no. (AMA)</span>: 00003677107 · 00003759036</span>
+      <span>ΓΕΜΗ 176450838000 · <span data-t="vat">VAT</span> <span data-t="vat_n">EL802443423</span> · <span data-t="seat">Registered office</span>: <span data-t="seat_a">Anatolikis Thrakis, 68131 Alexandroupoli</span></span>
+      <span><a href="/privacy/" data-t="priv_l">Privacy notice</a> · <a href="/terms/" data-t="terms_l">Booking terms</a></span>
     </div>
   </div>
 </footer>
@@ -423,7 +426,7 @@ addr:"Thrakis & Thermopylon (corner), Nea Chili, 68100 Alexandroupoli, Greece",
 info_title:"Good to know",langs_spoken:"We speak Greek, English, German, Spanish and Italian.",
 c_title:"Book directly with us",c_phone:"Phone",c_wa:"Message us on WhatsApp",l_wa:"Send via WhatsApp",ty_title:"Thank you!",ty_text:"We have received your request and will reply shortly with availability and our best price.",fb_text:"We couldn't send the form from here. Please send us your request directly:",sending:"Sending…",c_p:"Send us your dates and we will reply with availability and our best direct price. You can also call or message us on WhatsApp.",c_email:"Email",c_web:"Website",c_booking:"Book on Booking.com",
 l_name:"Name",l_email:"Email / phone",l_in:"Check-in",l_out:"Check-out",l_guests:"Guests",l_room:"Room",l_msg:"Message (optional)",l_send:"Send request",l_mail:"Send by email",l_copy:"Copy text",copied:"Copied. Paste it into an email to us.",
-err:"Please fill in your name, email or phone and both dates (check-out after check-in).",any:"Any room",managed:"Managed by",licence:"Property registry no. (AMA)",
+err:"Please fill in your name, email or phone and both dates (check-out after check-in).",any:"Any room",vat_n:"EL802443423",vat:"VAT",seat:"Registered office",seat_a:"Anatolikis Thrakis, 68131 Alexandroupoli",priv_l:"Privacy notice",terms_l:"Booking terms",priv_l2:"privacy notice",terms_l2:"booking terms",cons1:"By sending a request you agree to our",cons2:"and",cons3:".",managed:"Managed by",licence:"Property registry no. (AMA)",
 req_subject:"Booking request",req_intro:"Hello, I would like to ask about availability:",
 prev:"Previous photo",next:"Next photo"},
 el:{nav_rooms:"Δωμάτια",nav_reviews:"Κριτικές",nav_location:"Τοποθεσία",nav_info:"Χρήσιμα",nav_contact:"Επικοινωνία",book:"Κράτηση",
@@ -439,7 +442,7 @@ addr:"Θράκης & Θερμοπυλών (γωνία), Νέα Χηλή, 68100 �
 info_title:"Χρήσιμες πληροφορίες",langs_spoken:"Μιλάμε ελληνικά, αγγλικά, γερμανικά, ισπανικά και ιταλικά.",
 c_title:"Κάντε κράτηση απευθείας",c_phone:"Τηλέφωνο",c_wa:"Μήνυμα στο WhatsApp",l_wa:"Αποστολή μέσω WhatsApp",ty_title:"Ευχαριστούμε!",ty_text:"Λάβαμε το αίτημά σας και θα σας απαντήσουμε σύντομα με τη διαθεσιμότητα και την καλύτερη τιμή.",fb_text:"Δεν ήταν δυνατή η αποστολή από εδώ. Στείλτε μας το αίτημά σας απευθείας:",sending:"Αποστολή…",c_p:"Στείλτε μας τις ημερομηνίες σας και θα σας απαντήσουμε με τη διαθεσιμότητα και την καλύτερη τιμή απευθείας κράτησης. Μπορείτε επίσης να μας καλέσετε ή να μας στείλετε στο WhatsApp.",c_email:"Email",c_web:"Ιστοσελίδα",c_booking:"Κράτηση στο Booking.com",
 l_name:"Ονοματεπώνυμο",l_email:"Email / τηλέφωνο",l_in:"Άφιξη",l_out:"Αναχώρηση",l_guests:"Άτομα",l_room:"Δωμάτιο",l_msg:"Μήνυμα (προαιρετικό)",l_send:"Αποστολή αιτήματος",l_mail:"Αποστολή με email",l_copy:"Αντιγραφή κειμένου",copied:"Αντιγράφηκε. Επικολλήστε το σε ένα email προς εμάς.",
-err:"Συμπληρώστε όνομα, email ή τηλέφωνο και ημερομηνίες (η αναχώρηση μετά την άφιξη).",any:"Οποιοδήποτε",managed:"Διαχείριση",licence:"ΑΜΑ (Αριθμός Μητρώου Ακινήτου)",
+err:"Συμπληρώστε όνομα, email ή τηλέφωνο και ημερομηνίες (η αναχώρηση μετά την άφιξη).",any:"Οποιοδήποτε",vat_n:"802443423",vat:"ΑΦΜ",seat:"Έδρα",seat_a:"Ανατολικής Θράκης, 68131 Αλεξανδρούπολη",priv_l:"Πολιτική απορρήτου",terms_l:"Όροι κράτησης",priv_l2:"πολιτική απορρήτου",terms_l2:"όρους κράτησης",cons1:"Με την αποστολή του αιτήματος αποδέχεστε τους",cons2:"και την",cons3:".",managed:"Διαχείριση",licence:"ΑΜΑ (Αριθμός Μητρώου Ακινήτου)",
 req_subject:"Αίτημα κράτησης",req_intro:"Καλησπέρα, θα ήθελα να ρωτήσω για διαθεσιμότητα:",
 prev:"Προηγούμενη φωτογραφία",next:"Επόμενη φωτογραφία"},
 tr:{nav_rooms:"Odalar",nav_reviews:"Yorumlar",nav_location:"Konum",nav_info:"Bilgiler",nav_contact:"İletişim",book:"Rezervasyon",
@@ -455,7 +458,7 @@ addr:"Thrakis & Thermopylon köşesi, Nea Chili, 68100 Aleksandrupolis, Yunanist
 info_title:"Bilmeniz gerekenler",langs_spoken:"Yunanca, İngilizce, Almanca, İspanyolca ve İtalyanca konuşuyoruz.",
 c_title:"Doğrudan bizden rezervasyon",c_phone:"Telefon",c_wa:"WhatsApp'tan yazın",l_wa:"WhatsApp ile gönder",ty_title:"Teşekkürler!",ty_text:"Talebinizi aldık; müsaitlik ve en iyi fiyatımızla kısa süre içinde size dönüş yapacağız.",fb_text:"Form buradan gönderilemedi. Lütfen talebinizi doğrudan bize iletin:",sending:"Gönderiliyor…",c_p:"Tarihlerinizi gönderin, size müsaitlik ve en iyi doğrudan fiyatımızla dönelim. Bizi arayabilir veya WhatsApp'tan yazabilirsiniz.",c_email:"E-posta",c_web:"Web sitesi",c_booking:"Booking.com'da rezervasyon",
 l_name:"Ad soyad",l_email:"E-posta / telefon",l_in:"Giriş",l_out:"Çıkış",l_guests:"Kişi",l_room:"Oda",l_msg:"Mesaj (isteğe bağlı)",l_send:"Talebi gönder",l_mail:"E-posta ile gönder",l_copy:"Metni kopyala",copied:"Kopyalandı. Bize göndereceğiniz bir e-postaya yapıştırın.",
-err:"Lütfen adınızı, e-posta veya telefonunuzu ve iki tarihi girin (çıkış, girişten sonra olmalı).",any:"Fark etmez",managed:"İşletmeci",licence:"Mülk sicil no. (AMA)",
+err:"Lütfen adınızı, e-posta veya telefonunuzu ve iki tarihi girin (çıkış, girişten sonra olmalı).",any:"Fark etmez",vat_n:"EL802443423",vat:"Vergi no.",seat:"Merkez adresi",seat_a:"Anatolikis Thrakis, 68131 Dedeağaç",priv_l:"Gizlilik bildirimi",terms_l:"Rezervasyon koşulları",priv_l2:"gizlilik bildirimimizi",terms_l2:"rezervasyon koşullarımızı",cons1:"Talep göndererek",cons2:"ve",cons3:" kabul etmiş olursunuz.",managed:"İşletmeci",licence:"Mülk sicil no. (AMA)",
 req_subject:"Rezervasyon talebi",req_intro:"Merhaba, müsaitlik hakkında bilgi almak istiyorum:",
 prev:"Önceki fotoğraf",next:"Sonraki fotoğraf"}};
 
